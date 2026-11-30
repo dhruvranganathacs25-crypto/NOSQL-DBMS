@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "6b03b7b74b83b103c7faf940"
+  },
+  "Rollno": 12,
+  "Age": 22,
+  "ContactNo": "9988776655",
+  "EmailId": "abc12@gmail.com",
+  "Name": "XYZ"
+},
+{
+  "_id": {
+    "$oid": "6b03b7b74b83b103c7faf93f"
+  },
+  "Rollno": 11,
+  "Age": 21,
+  "ContactNo": "9123456780",
+  "EmailId": "abc11@gmail.com",
+  "Name": "FEM"
+},
+{
+  "_id": {
+    "$oid": "6b03b7b74b83b103c7faf93e"
+  },
+  "Rollno": 10,
+  "Age": 20,
+  "ContactNo": "9876543210",
+  "EmailId": "newemail10@gmail.com",
+  "Name": "ABC"
+}]

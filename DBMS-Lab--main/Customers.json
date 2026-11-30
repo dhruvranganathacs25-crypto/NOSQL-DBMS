@@ -1,0 +1,56 @@
+[{
+  "_id": {
+    "$oid": "6b0cee33674e674a3a45289a"
+  },
+  "Cust_id": 101,
+  "Acc_Bal": 1500,
+  "Acc_Type": "Z"
+},
+{
+  "_id": {
+    "$oid": "6b0cee33674e674a3a45289b"
+  },
+  "Cust_id": 102,
+  "Acc_Bal": 800,
+  "Acc_Type": "Z"
+},
+{
+  "_id": {
+    "$oid": "6b0cee33674e674a3a45289c"
+  },
+  "Cust_id": 103,
+  "Acc_Bal": 2000,
+  "Acc_Type": "Z"
+},
+{
+  "_id": {
+    "$oid": "6b0cee33674e674a3a45289d"
+  },
+  "Cust_id": 101,
+  "Acc_Bal": 1000,
+  "Acc_Type": "Z"
+},
+{
+  "_id": {
+    "$oid": "6b0cee33674e674a3a45289e"
+  },
+  "Cust_id": 104,
+  "Acc_Bal": 2500,
+  "Acc_Type": "S"
+},
+{
+  "_id": {
+    "$oid": "6b0cee33674e674a3a45289f"
+  },
+  "Cust_id": 102,
+  "Acc_Bal": 600,
+  "Acc_Type": "Z"
+},
+{
+  "_id": {
+    "$oid": "6b0cee33674e674a3a4528a0"
+  },
+  "Cust_id": 105,
+  "Acc_Bal": 3000,
+  "Acc_Type": "S"
+}]
